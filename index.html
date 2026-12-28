@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snehna | Women's Fashion</title>
+
+  <!-- Google Fonts: Elegant Serif, Clean Sans, and Cursive for Poetry -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Dancing+Script:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="#top" class="brand-mini">Snehna</a>
+      <ul class="nav-links">
+        <li><a href="#trends">Trends</a></li>
+        <li><a href="#princess">Snehna Princess</a></li>
+        <li><a href="#inspiration">Inspiration</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div id="top" class="hero container">
+      <img src="snehna.jpeg" alt="Snehna Logo" class="hero-logo" />
+      <p class="hero-tagline" id="hero-tagline"></p>
+      <span class="month-pill" id="month-pill"></span>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Trends for This Month -->
+    <section id="trends" class="section container">
+      <div class="section-header">
+        <span class="section-kicker">Curated Collection</span>
+        <h2>Trends for This Month</h2>
+        <p class="section-subtitle" id="trends-subtitle"></p>
+      </div>
+      <div class="grid trends-grid" id="trends-container"></div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- Section 2: Snehna Princess (5 Customers) -->
+    <section id="princess" class="section container">
+      <div class="section-header">
+        <span class="section-kicker">Our Muses</span>
+        <h2>Snehna Princess</h2>
+        <p class="section-subtitle">
+          Five stunning clicks from our community wearing Snehna this month.
+        </p>
+      </div>
+      <div class="grid princess-grid" id="princess-container"></div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- Section 3: Design Inspiration & Poetry -->
+    <section id="inspiration" class="section container">
+      <div class="section-header">
+        <span class="section-kicker">Behind the Craft</span>
+        <h2>Inspiration</h2>
+        <p class="section-subtitle">
+          The verses, art, and beauty of nature that shaped this month's silhouettes.
+        </p>
+      </div>
+      <div class="inspiration-list" id="inspiration-container"></div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- Section 4: Contact Us -->
+    <section id="contact" class="section container">
+      <div class="section-header">
+        <span class="section-kicker">Get in Touch</span>
+        <h2>Contact Us</h2>
+        <p class="section-subtitle">
+          For orders, custom sizing, or styling inquiries, reach out to us directly.
+        </p>
+      </div>
+      <div class="contact-card" id="contact-container"></div>
+    </section>
+
+<!-- Founder's Thought -->
+    <section id="founder" class="founder-section">
+      <div class="container founder-box">
+        <span class="section-kicker">Founder's Thought</span>
+        <blockquote class="founder-quote" id="founder-quote"></blockquote>
+        <div class="founder-profile">
+          <img id="founder-img" class="founder-avatar" alt="Founder of Snehna" />
+          <p class="founder-sign" id="founder-sign"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Snehna. Crafted with grace.</p>
+  </footer>
+
+  <!-- Lightbox Modal for Bigger Snehna Princess Poster -->
+  <div id="princess-lightbox" class="lightbox" aria-hidden="true">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
+      <img id="lightbox-img" src="" alt="Snehna Princess Poster" />
+      <div class="lightbox-caption">
+        <h3 id="lightbox-name"></h3>
+        <p id="lightbox-dress"></p>
+        <a id="lightbox-insta" class="insta-link" href="#" target="_blank" rel="noopener noreferrer"></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Load monthly data first, then render script -->
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

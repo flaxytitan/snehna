@@ -1,0 +1,617 @@
+/* =========================================
+   Snehna Brand Theme (Matched to snehna.jpeg)
+   ========================================= */
+:root {
+  --bg-cream: #fcf9f2;
+  --bg-soft: #f5efe2;
+  --card-bg: #ffffff;
+  --plum: #3d1d47;
+  --plum-light: #5c3a67;
+  --gold: #c49a3d;
+  --gold-soft: #e9d7a8;
+  --text-dark: #2c1e31;
+  --text-muted: #6b5b70;
+  --border-light: rgba(61, 29, 71, 0.12);
+  --shadow: 0 10px 30px rgba(61, 29, 71, 0.07);
+  --radius: 16px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bg-cream);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+.container {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+}
+
+/* =========================================
+   Header & Hero
+   ========================================= */
+.site-header {
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 0;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.brand-mini {
+  font-family: "Dancing Script", cursive;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--plum);
+  text-decoration: none;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.6rem;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--plum);
+  font-size: 0.92rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.hero {
+  text-align: center;
+  padding: 1.5rem 0 1rem;
+}
+
+.hero-logo {
+  width: 240px;
+  max-width: 75%;
+  height: auto;
+  border-radius: 50%;
+  mix-blend-mode: multiply;
+  margin-bottom: 0.75rem;
+}
+
+.hero-tagline {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.35rem;
+  font-style: italic;
+  color: var(--plum-light);
+  margin-bottom: 1rem;
+}
+
+.month-pill {
+  display: inline-block;
+  padding: 0.35rem 1.1rem;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  color: var(--plum);
+  background: var(--bg-soft);
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+/* =========================================
+   Shared Section Styles
+   ========================================= */
+.section {
+  padding: 4rem 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.section-kicker {
+  display: inline-block;
+  color: var(--gold);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 0.35rem;
+}
+
+.section-header h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  color: var(--plum);
+  font-weight: 600;
+}
+
+.section-subtitle {
+  color: var(--text-muted);
+  max-width: 560px;
+  margin: 0.5rem auto 0;
+  font-size: 0.95rem;
+}
+
+.divider {
+  width: min(220px, 50%);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  margin: 0 auto;
+}
+
+/* =========================================
+   Section 1: Trends Grid
+   ========================================= */
+.trends-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.75rem;
+}
+
+.trend-card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease;
+}
+
+.trend-card:hover {
+  transform: translateY(-4px);
+}
+
+.trend-img-wrap {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  background: var(--bg-soft);
+  overflow: hidden;
+}
+
+.trend-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.trend-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--plum);
+  color: #fff;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+}
+
+.trend-body {
+  padding: 1.2rem;
+}
+
+.trend-body h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.45rem;
+  color: var(--plum);
+  margin-bottom: 0.3rem;
+}
+
+.trend-body p {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.trend-price {
+  font-weight: 600;
+  color: var(--gold);
+  font-size: 0.95rem;
+}
+
+/* =========================================
+   Section 2: Snehna Princess (5 Cards)
+   ========================================= */
+.princess-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.4rem;
+}
+
+.princess-card {
+  position: relative;
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+.princess-img-wrap {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  background: linear-gradient(145deg, #f5efe2, #eadfc8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.princess-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* To Be Announced Sticker */
+.tba-placeholder {
+  padding: 1.5rem;
+  color: var(--plum-light);
+}
+
+.tba-crown {
+  font-size: 2.4rem;
+  color: var(--gold);
+  margin-bottom: 0.5rem;
+}
+
+.tba-sticker {
+  position: absolute;
+  top: 22px;
+  right: -38px;
+  background: var(--gold);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.35rem 2.6rem;
+  transform: rotate(35deg);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.princess-info {
+  padding: 1rem;
+}
+
+.princess-info h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.3rem;
+  color: var(--plum);
+}
+
+.princess-dress {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin: 0.15rem 0 0.45rem;
+}
+
+.insta-link {
+  display: inline-block;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--plum);
+  text-decoration: none;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  background: var(--bg-soft);
+  border: 1px solid var(--gold-soft);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.insta-link:hover {
+  background: var(--plum);
+  color: #fff;
+}
+
+/* =========================================
+   Section 3: Inspiration & Poetry Cards
+   ========================================= */
+.inspiration-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.inspiration-card {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow);
+}
+
+.inspiration-media {
+  background: var(--bg-soft);
+  min-height: 280px;
+}
+
+.inspiration-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.inspiration-content {
+  padding: 2rem 2.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.inspiration-type {
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--plum);
+  background: var(--gold-soft);
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  margin-bottom: 0.8rem;
+}
+
+.inspiration-content h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.8rem;
+  color: var(--plum);
+  margin-bottom: 0.2rem;
+}
+
+.inspiration-creator {
+  font-size: 0.9rem;
+  color: var(--gold);
+  font-weight: 500;
+  margin-bottom: 1.1rem;
+}
+
+.poem-text {
+  font-family: "Dancing Script", cursive;
+  font-size: 1.65rem;
+  line-height: 1.55;
+  color: var(--text-dark);
+  white-space: pre-line;
+  margin-bottom: 1.2rem;
+}
+
+.inspired-dress-note {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  border-left: 3px solid var(--gold);
+  padding-left: 0.75rem;
+}
+
+/* =========================================
+   Section 4: Contact Us
+   ========================================= */
+.contact-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 2.25rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.contact-item h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.35rem;
+  color: var(--plum);
+  margin-bottom: 0.35rem;
+}
+
+.contact-item a,
+.contact-item p {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  word-break: break-word;
+}
+
+.contact-item a:hover {
+  color: var(--gold);
+}
+
+/* =========================================
+   Founder's Thought & Footer
+   ========================================= */
+.founder-section {
+  background: var(--plum);
+  color: var(--bg-cream);
+  padding: 4rem 0;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.founder-box {
+  max-width: 760px;
+}
+
+.founder-quote {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(1.35rem, 2.8vw, 1.85rem);
+  font-style: italic;
+  line-height: 1.65;
+  margin: 1rem 0 1.4rem;
+}
+
+.founder-sign {
+  font-family: "Dancing Script", cursive;
+  font-size: 1.75rem;
+  color: var(--gold-soft);
+}
+
+.site-footer {
+  text-align: center;
+  padding: 1.25rem;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  background: var(--bg-soft);
+}
+
+/* =========================================
+   Responsive Adjustments
+   ========================================= */
+@media (max-width: 768px) {
+  .inspiration-card {
+    grid-template-columns: 1fr;
+  }
+
+  .inspiration-media {
+    max-height: 300px;
+  }
+
+  .inspiration-content {
+    padding: 1.5rem;
+  }
+}
+
+/* =========================================
+   Clickable Princess Poster & Lightbox
+   ========================================= */
+.princess-img-wrap.clickable {
+  cursor: pointer;
+}
+
+.princess-img-wrap.clickable img {
+  transition: transform 0.3s ease;
+}
+
+.princess-img-wrap.clickable:hover img {
+  transform: scale(1.04);
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.lightbox.active {
+  display: flex;
+}
+
+.lightbox-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(30, 14, 36, 0.82);
+  backdrop-filter: blur(4px);
+}
+
+.lightbox-content {
+  position: relative;
+  z-index: 1;
+  background: var(--bg-cream);
+  border-radius: var(--radius);
+  max-width: 520px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  border: 2px solid var(--gold);
+}
+
+.lightbox-content img {
+  width: 100%;
+  max-height: 68vh;
+  object-fit: contain;
+  border-radius: 10px;
+  background: var(--bg-soft);
+  display: block;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background: var(--plum);
+  color: #fff;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox-close:hover {
+  background: var(--gold);
+}
+
+.lightbox-caption {
+  padding: 1rem 0.5rem 0.25rem;
+}
+
+.lightbox-caption h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.6rem;
+  color: var(--plum);
+}
+
+.lightbox-caption p {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 0.6rem;
+}
+
+/* =========================================
+   Round Founder Image
+   ========================================= */
+.founder-profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.founder-avatar {
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--gold);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  background: var(--bg-soft);
+}
